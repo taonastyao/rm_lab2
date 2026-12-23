@@ -12,6 +12,7 @@ ignore = ["E501"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["."]
+norecursedirs = ["clip_reproject/test", "clip_reproject/help", ".git", "dist", "build"]
 
 [tool.coverage.run]
 source = ["clip_reproject"]
