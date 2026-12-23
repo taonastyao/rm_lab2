@@ -2,7 +2,7 @@
 line-length = 120
 target-version = "py312"
 # Исключаем старые тесты из шаблона QGIS и служебные папки
-exclude = ["clip_reproject/test", ".git", "dist", "build", "__pycache__"]
+exclude = ["clip_reproject/test", "clip_reproject/help", ".git", "dist", "build", "__pycache__"]
 
 [tool.ruff.lint]
 # Проверяем только критичные ошибки: синтаксис, неопределённые имена, неиспользуемые импорты
