@@ -1,0 +1,18 @@
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+# Исключаем старые тесты из шаблона QGIS и служебные папки
+exclude = ["clip_reproject/test", ".git", "dist", "build", "__pycache__"]
+
+[tool.ruff.lint]
+# Проверяем только критичные ошибки: синтаксис, неопределённые имена, неиспользуемые импорты
+select = ["E4", "E7", "E9", "F"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.coverage.run]
+source = ["clip_reproject"]
+omit = ["*/resources.py", "*/*__init__.py"]
